@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gemini Exporter</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    /* --- AESTHETIC THEME SETUP --- */
+    :root {
+      --primary: #8e94f2;   /* Soft Purple */
+      --secondary: #a7c5eb; /* Pastel Blue */
+      --bg: #f3f6fb;       /* Very Light Gray Blue */
+      --card: #ffffff;      /* Pure White */
+      --text-main: #4a5568; /* Soft Dark Gray */
+      --text-light: #a0aec0;/* Light Gray */
+      --shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    }
+    
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Inter', sans-serif; }
+    
+    body {
+      width: 340px;
+      padding: 20px;
+      background: var(--bg);
+      color: var(--text-main);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    /* --- HEADER CARD --- */
+    .header-card {
+      background: var(--card);
+      width: 100%;
+      padding: 16px;
+      border-radius: 16px;
+      box-shadow: var(--shadow);
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .header-title {
+      font-size: 18px;
+      font-weight: 600;
+      color: var(--text-main);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+    }
+    
+    .header-subtitle {
+      font-size: 12px;
+      color: var(--text-light);
+      margin-top: 4px;
+    }
+
+    /* --- BUTTON CONTAINER --- */
+    .actions {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    /* --- AESTHETIC BUTTONS --- */
+    .btn {
+      display: flex;
+      align-items: center;
+      justify-content: flex-start;
+      width: 100%;
+      padding: 12px 16px;
+      border: none;
+      border-radius: 12px;
+      cursor: pointer;
+      font-weight: 500;
+      font-size: 14px;
+      transition: all 0.2s ease;
+      background: var(--card);
+      box-shadow: var(--shadow);
+      color: var(--text-main);
+      gap: 12px;
+      text-align: left;
+    }
+
+    .btn-icon {
+      font-size: 20px;
+      background: var(--bg);
+      padding: 8px;
+      border-radius: 10px;
+      transition: all 0.2s;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+    }
+
+    /* Specific Colors for buttons */
+    .btn-md:hover .btn-icon { background: #e3e8ff; color: var(--primary); }
+    .btn-txt:hover .btn-icon { background: #eef6fc; color: var(--secondary); }
+
+    /* --- STATUS & FOOTER --- */
+    #status {
+      font-size: 13px;
+      text-align: center;
+      margin-top: 16px;
+      min-height: 20px;
+      font-weight: 500;
+      color: var(--primary);
+    }
+
+    .footer {
+      margin-top: 20px;
+      font-size: 11px;
+      color: var(--text-light);
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="header-card">
+    <div class="header-title">✨ Gemini Save</div>
+    <div class="header-subtitle">Save your chats, aesthetically.</div>
+  </div>
+  
+  <div class="actions">
+    <button id="exportMdBtn" class="btn btn-md">
+      <span class="btn-icon">📝</span>
+      <span>Download as Markdown (.md)</span>
+    </button>
+    <button id="exportTxtBtn" class="btn btn-txt">
+      <span class="btn-icon">📄</span>
+      <span>Download as Plain Text (.txt)</span>
+    </button>
+  </div>
+  
+  <div id="status">Is this chat worth saving? 🤔</div>
+
+  <div class="footer">
+    Made for dreamers. By a dreamer.
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

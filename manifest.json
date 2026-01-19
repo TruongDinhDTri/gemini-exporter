@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "Gemini Chat Exporter ✨",
+  "version": "1.1",
+  "description": "Export your Gemini conversations to Markdown or TXT aesthetically.",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "downloads"
+  ],
+  "host_permissions": [
+    "https://gemini.google.com/*"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "export-16.png",
+      "32": "export-32.png",
+      "128": "export-128.png"
+    }
+  },
+  "icons": {
+    "16": "export-16.png",
+    "32": "export-32.png",
+    "128": "export-128.png"
+  }
+}
